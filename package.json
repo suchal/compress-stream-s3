@@ -1,0 +1,17 @@
+{
+  "name": "s3-smart-uploader",
+  "version": "1.1.0",
+  "description": "Compress and stream upload images to S3",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.400.0",
+    "@aws-sdk/lib-storage": "^3.400.0",
+    "glob": "^10.3.10",
+    "p-map": "^4.0.0",
+    "sharp": "^0.32.6",
+    "yargs": "^17.7.2"
+  }
+}
